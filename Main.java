@@ -3,7 +3,7 @@ import java.util.Scanner;
 import java.sql.*;
 class Main{
     public static void main(String[] args) throws SQLException {
-      Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/practice","root","vignesh123");
+      Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/practice","****","**********");
       Scanner sc = new Scanner(System.in);
         System.out.println("*** STUDENT DETAILS SYSTEM ***");
         while(true){
